@@ -1,0 +1,9 @@
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/CMSIS/core_cm33.h:2358:22:__NVIC_EnableIRQ	16	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/CMSIS/core_cm33.h:2555:22:__NVIC_SetPriority	16	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/drivers/fsl_common_arm.h:672:24:EnableIRQ	24	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/drivers/fsl_ctimer.h:517:20:CTIMER_StartTimer	16	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/board/peripherals.c:199:13:CTIMER0_init	16	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/board/peripherals.c:249:13:GPIO0_init	8	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/board/peripherals.c:260:13:BOARD_InitPeripherals_CommonPostInit	8	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/board/peripherals.c:276:6:BOARD_InitPeripherals	8	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/board/peripherals.c:292:6:BOARD_InitBootPeripherals	8	static

@@ -1,0 +1,5 @@
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/drivers/fsl_clock.h:1488:20:CLOCK_EnableClock	24	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/drivers/fsl_port.h:360:20:PORT_SetPinConfig	32	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/drivers/fsl_port.h:463:20:PORT_SetPinMux	24	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/board/pin_mux.c:60:6:BOARD_InitBootPins	8	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/board/pin_mux.c:116:6:BOARD_InitPins	88	static

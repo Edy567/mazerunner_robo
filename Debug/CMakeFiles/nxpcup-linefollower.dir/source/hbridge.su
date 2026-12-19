@@ -1,0 +1,4 @@
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/drivers/fsl_gpio.h:345:20:GPIO_PinWrite	24	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/source/hbridge.c:10:6:HbridgeInit	40	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/source/hbridge.c:31:6:HbridgeSpeed	24	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/source/hbridge.c:52:6:HbridgeBrake	16	static

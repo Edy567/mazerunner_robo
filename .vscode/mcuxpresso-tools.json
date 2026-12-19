@@ -1,0 +1,15 @@
+{
+  "version": "26.10.1",
+  "toolchainPath": "C:\\NXP\\MCUXpressoIDE_25.6.136\\ide\\tools",
+  "linkedProjects": [],
+  "trustZoneType": "none",
+  "multicoreType": "none",
+  "projectType": "sdk-freestanding",
+  "sdk": {
+    "version": "24.12.00",
+    "boardId": "frdmmcxn947",
+    "path": "",
+    "deviceId": "MCXN947",
+    "coreId": "cm33_core0_MCXN947"
+  }
+}

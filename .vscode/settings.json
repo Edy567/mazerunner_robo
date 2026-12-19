@@ -1,0 +1,24 @@
+{
+  "cmake.configureOnOpen": false,
+  "C_Cpp.errorSquiggles": "disabled",
+  "C_Cpp.files.exclude": {
+    "**/.vscode": true,
+    "**/__repo__": true
+  },
+  "C_Cpp.exclusionPolicy": "checkFolders",
+  "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+  "cmake.useCMakePresets": "always",
+  "cmake.buildTask": true,
+  "cmake.skipConfigureIfCachePresent": true,
+  "cmake.sourceDirectory": "${workspaceFolder}",
+  "cmake.environment": {
+    "PATH": "${command:mcuxpresso.pathWithVenv}",
+    "ARMGCC_DIR": "${command:mcuxpresso.toolchainPath}",
+    "SdkRootDirPath": "${command:mcuxpresso.repoPath}"
+  },
+  "cmake.configureArgs": [
+    "-DPOSTPROCESS_UTILITY=${command:mcuxpresso.postProcessPath}",
+    "-DCMAKE_TOOLCHAIN_FILE=${command:mcuxpresso.toolchainFilePath}",
+    "-DSdkRootDirPath=${command:mcuxpresso.repoPath}"
+  ]
+}

@@ -1,0 +1,1261 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "nxpcup-linefollower.axf"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"target_link_libraries",
+			"target_include_directories"
+		],
+		"files" : 
+		[
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 49,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 261,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 263,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 211,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 229,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 246,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "          -mfpu=fpv5-sp-d16 -mfloat-abi=hard     -DSDK_DEBUGCONSOLE=0     -std=gnu99     -DCPU_MCXN947VDF     -DCPU_MCXN947VDF_cm33     -DCPU_MCXN947VDF_cm33_core0     -DMCUXPRESSO_SDK     -DMCUX_META_BUILD     -DMCXN947_cm33_core0_SERIES     -DCR_INTEGER_PRINTF     -DPRINTF_FLOAT_ENABLE=0     -D__MCUXPRESSO     -D__USE_CMSIS     -DDEBUG     -O0     -fno-common     -fmerge-constants     -g3     -mcpu=cortex-m33 -ffunction-sections -fdata-sections -fno-builtin -imacros \"C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/source/mcux_config.h\"     -fstack-usage     -mcpu=cortex-m33     -mthumb "
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 4,
+					"path" : "/redlib/include"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/drivers"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/CMSIS"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/CMSIS/m-profile"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/device"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/device/periph"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/utilities"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/utilities/str"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/utilities/debug_console_lite"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/component/uart"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/CMSIS_driver/Include"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/board"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/source"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/include"
+				}
+			],
+			"language" : "C",
+			"sourceIndexes" : 
+			[
+				10,
+				12,
+				14,
+				15,
+				17,
+				20,
+				26,
+				106,
+				108,
+				110,
+				112,
+				114,
+				117,
+				119,
+				121,
+				124,
+				126,
+				128,
+				130,
+				132,
+				135,
+				137,
+				139,
+				141,
+				142,
+				144,
+				145,
+				147,
+				148,
+				151,
+				153
+			]
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "          -mfpu=fpv5-sp-d16 -mfloat-abi=hard     -mcpu=cortex-m33     -mthumb "
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 4,
+					"path" : "/redlib/include"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/drivers"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/CMSIS"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/CMSIS/m-profile"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/device"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/device/periph"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/utilities"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/utilities/str"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/utilities/debug_console_lite"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/component/uart"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/CMSIS_driver/Include"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/board"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/source"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/include"
+				}
+			],
+			"language" : "ASM",
+			"sourceIndexes" : 
+			[
+				150
+			]
+		}
+	],
+	"id" : "nxpcup-linefollower::@6890427a1f51a3e7e1df",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-mfpu=fpv5-sp-d16 -mfloat-abi=hard     -DSDK_DEBUGCONSOLE=0     -std=gnu99     -DCPU_MCXN947VDF     -DCPU_MCXN947VDF_cm33     -DCPU_MCXN947VDF_cm33_core0     -DMCUXPRESSO_SDK     -DMCUX_META_BUILD     -DMCXN947_cm33_core0_SERIES     -DCR_INTEGER_PRINTF     -DPRINTF_FLOAT_ENABLE=0     -D__MCUXPRESSO     -D__USE_CMSIS     -DDEBUG     -O0     -fno-common     -fmerge-constants     -g3     -mcpu=cortex-m33 -ffunction-sections -fdata-sections -fno-builtin -imacros \"C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/source/mcux_config.h\"     -fstack-usage     -mcpu=cortex-m33     -mthumb",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-mfpu=fpv5-sp-d16 -mfloat-abi=hard     -specs=redlib.specs     -nostdlib     -Xlinker     -no-warn-rwx-segments     -Xlinker     -Map=output.map     -Xlinker     --gc-sections     -Xlinker     -print-memory-usage     -Xlinker     --sort-section=alignment     -Xlinker     --cref     -mcpu=cortex-m33     -mthumb     -T\"C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/nxpcup-linefollower_Debug.ld\"     -L\"C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/linkerScripts/Debug\"",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "-Wl,--start-group",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-Wl,--end-group",
+				"role" : "libraries"
+			}
+		],
+		"language" : "C"
+	},
+	"name" : "nxpcup-linefollower",
+	"nameOnDisk" : "nxpcup-linefollower.axf",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Header Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				11,
+				13,
+				16,
+				18,
+				19,
+				21,
+				22,
+				23,
+				24,
+				25,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				77,
+				78,
+				79,
+				80,
+				81,
+				82,
+				83,
+				84,
+				85,
+				86,
+				87,
+				88,
+				89,
+				90,
+				91,
+				92,
+				93,
+				94,
+				95,
+				96,
+				97,
+				98,
+				99,
+				100,
+				101,
+				102,
+				103,
+				104,
+				105,
+				107,
+				109,
+				111,
+				113,
+				115,
+				116,
+				118,
+				120,
+				122,
+				123,
+				125,
+				127,
+				129,
+				131,
+				133,
+				134,
+				136,
+				138,
+				140,
+				143,
+				146,
+				149,
+				152,
+				154
+			]
+		},
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				10,
+				12,
+				14,
+				15,
+				17,
+				20,
+				26,
+				106,
+				108,
+				110,
+				112,
+				114,
+				117,
+				119,
+				121,
+				124,
+				126,
+				128,
+				130,
+				132,
+				135,
+				137,
+				139,
+				141,
+				142,
+				144,
+				145,
+				147,
+				148,
+				151,
+				153
+			]
+		},
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				150
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/cmsis_compiler.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/cmsis_gcc.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/cmsis_version.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/core_cm33.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/tz_context.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/m-profile/armv8m_mpu.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/m-profile/cmsis_gcc_m.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS_driver/Include/Driver_Common.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS_driver/Include/Driver_I2C.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "board/app.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "board/board.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "board/board.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "board/clock_config.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "board/clock_config.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "board/hardware_init.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "board/peripherals.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "board/peripherals.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "board/pin_mux.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "board/pin_mux.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "board/RTE_Device.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "component/uart/fsl_adapter_lpuart.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "component/uart/fsl_adapter_uart.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/fsl_device_registers.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/MCXN947_cm33_core0.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/MCXN947_cm33_core0_COMMON.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/MCXN947_cm33_core0_features.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "device/system_MCXN947_cm33_core0.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/system_MCXN947_cm33_core0.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_ADC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_AHBSC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_BSP32.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_CACHE64_CTRL.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_CACHE64_POLSEL.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_CAN.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_CDOG.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_CMC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_CRC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_CTIMER.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_DIGTMP.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_DM.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_DMA.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_EIM.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_EMVSIM.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_ENET.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_ERM.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_EVTG.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_EWM.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_FLEXIO.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_FLEXSPI.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_FMU.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_FMUTEST.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_FREQME.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_GDET.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_GPIO.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_HPDAC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_I2S.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_I3C.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_INPUTMUX.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_INTM.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_ITRC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_LPCMP.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_LPDAC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_LPI2C.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_LPSPI.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_LPTMR.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_LPUART.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_LP_FLEXCOMM.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_MAILBOX.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_MRT.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_NPX.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_OPAMP.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_OSTIMER.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_OTPC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_PDM.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_PINT.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_PKC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_PLU.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_PORT.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_POWERQUAD.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_PUF.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_PWM.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_QDC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_RTC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_S50.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_SCG.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_SCT.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_SEMA42.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_SINC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_SMARTDMA.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_SPC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_SYSCON.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_SYSPM.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_TRDC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_TSI.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_USB.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_USBDCD.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_USBHS.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_USBHSDCD.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_USBNC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_USBPHY.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_USDHC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_UTICK.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_VBAT.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_VREF.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_WUU.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_WWDT.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_clock.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_clock.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_common.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_common.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_common_arm.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_common_arm.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_ctimer.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_ctimer.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_edma.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_edma.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_edma_core.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_edma_soc.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_edma_soc.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_gpio.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_gpio.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_inputmux.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_inputmux.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_inputmux_connections.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_lpflexcomm.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_lpflexcomm.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_lpi2c.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_lpi2c.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_lpi2c_cmsis.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_lpi2c_cmsis.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_lpi2c_edma.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_lpi2c_edma.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_lpuart.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_lpuart.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_port.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_pwm.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_pwm.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_reset.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_reset.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_spc.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_spc.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/hbridge.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/main.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/mcux_config.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/semihost_hardfault.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "startup/boot_multicore_slave.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "startup/boot_multicore_slave.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "startup/startup_mcxn947_cm33_core0.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "utilities/fsl_assert.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "utilities/fsl_assert.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "utilities/fsl_memcpy.S",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "utilities/debug_console_lite/fsl_debug_console.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "utilities/debug_console_lite/fsl_debug_console.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "utilities/str/fsl_str.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "utilities/str/fsl_str.h",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

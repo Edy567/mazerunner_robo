@@ -1,0 +1,7 @@
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/drivers/fsl_clock.h:1488:20:CLOCK_EnableClock	24	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/board/clock_config.c:47:6:BOARD_InitBootClocks	8	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/board/clock_config.c:83:6:BOARD_BootClockFRO12M	24	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/board/clock_config.c:151:6:BOARD_BootClockFROHF48M	24	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/board/clock_config.c:225:6:BOARD_BootClockFROHF144M	24	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/board/clock_config.c:328:6:BOARD_BootClockPLL150M	48	static
+C:/Users/User/OneDrive/Dokumenty/NXPviatamea2/nxp_line_follower/nxpcup-linefollower/board/clock_config.c:437:6:BOARD_BootClockPLL100M	48	static
